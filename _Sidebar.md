@@ -1,11 +1,16 @@
-# 🏛️ Org .github
+# Org .github
 
-## 🧭 Navigate
-- [🏠 Home](Home)
-- [🎯 Project board](https://github.com/orgs/Colorado-Startups/projects/27)
-- [🐛 Issues](https://github.com/Colorado-Startups/.github/issues)
-- [📦 Code and docs](https://github.com/Colorado-Startups/.github)
-- [🌐 Live site](https://coloradostartups.org)
+```mermaid
+graph TD
+  Home["Home"] --> Board["Project #27"]
+  Board --> Issues["Issues"]
+  Issues --> Org["Org Profile"]
+  Org --> Site["coloradostartups.org"]
+```
 
-## 🗺️ Network
-- [🏛️ 6-Region Network](https://github.com/Colorado-Startups)
+- [Home](Home)
+- [Project #27](https://github.com/orgs/Colorado-Startups/projects/27)
+- [Issues](https://github.com/Colorado-Startups/.github/issues)
+- [Repository](https://github.com/Colorado-Startups/.github)
+- [Organization](https://github.com/Colorado-Startups)
+- [Live site](https://coloradostartups.org)

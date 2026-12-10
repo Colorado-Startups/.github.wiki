@@ -1,69 +1,45 @@
-# 🏛️ Colorado Startups Org (.github) Wiki
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.2/dist/logo/emblem-512.png" alt="Colorado Startups crest" width="96">
+
+# Colorado Startups Org (.github) Wiki
 
 ```mermaid
 flowchart TB
-  GH[".github org hub"] --> PROF["profile/README.md"]
+  GH[".github org hub"] --> PROF["profile/README.md (#41 merged)"]
   GH --> CT["cloud-test"]
   GH --> CP["ci-pool"]
   GH --> WT["workflow-templates"]
   GH --> Q["quality/"]
-  CT --> R24["24 active repos"]
-  CP --> R24
-  WT --> R24
-  PROF --> REG6["Locked 6-region system"]
-  classDef hub fill:#F5F3FF,stroke:#7C3AED,color:#4C1D95
-  classDef tool fill:#EFF6FF,stroke:#2563EB,color:#1E3A8A
-  classDef live fill:#ECFDF5,stroke:#059669,color:#065F46
-  class GH hub
-  class PROF,CT,CP,WT,Q tool
-  class R24,REG6 live
+  PROF --> REG6["6-Place System (Brand v5.0.0-rc.2 / Decision #126)"]
 ```
 
-## 📊 KPIs
+[![Map of Colorado and six startup places](https://coloradostartups.org/maps/colorado.svg)](https://coloradostartups.org/regions/)
 
-| Surface | Purpose |
-| --- | --- |
-| `profile/README.md` | Organization profile |
-| `cloud-test` | Shared cloud testing |
-| `ci-pool` | Shared CI pool |
-| `workflow-templates` | Reusable workflow starts |
-| `quality/` | Shared quality assets |
+## 📊 Six Locked Places (Activity Ranked `#1` to `#6`)
 
-## 🧭 Architecture and Anchors
-
-| Region | Domain |
-| --- | --- |
-| Photon Mountain | `photonmountain.co` |
-| Fusion Canyon | `fusioncanyon.co` |
-| Space Peak | `spacepeak.co` |
-| Genome Basin | `genomebasin.co`; `biosciencebasin.co` 301 redirect |
-| Aero Plateau | `aeroplateau.co` |
-| Therma Mesa | `thermamesa.co` |
+| Rank | Place | Brand Towns | Meaning | Domain |
+|---:|---|---|---|---|
+| `#1` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.2/dist/crests/photon-mountain-512.png" width="24" alt=""> [Photon Mountain](https://github.com/Colorado-Startups/photon-mountain) | Boulder, Golden, Arvada, Denver | The mountain of light | `photonmountain.co` (Wave 4B) |
+| `#2` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.2/dist/crests/space-peak-512.png" width="24" alt=""> [Space Peak](https://github.com/Colorado-Startups/space-peak) | Colorado Springs, Manitou Springs | The peak of flight, the gateway to space | [`spacepeak.co`](https://spacepeak.co) (Live) |
+| `#3` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.2/dist/crests/fusion-canyon-512.png" width="24" alt=""> [Fusion Canyon](https://github.com/Colorado-Startups/fusion-canyon) | Fort Collins, Loveland, Windsor | The place of fusion energy, the place of stars | `fusioncanyon.co` (Wave 4C) |
+| `#4` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.2/dist/crests/aero-plateau-512.png" width="24" alt=""> [Aero Plateau](https://github.com/Colorado-Startups/aero-plateau) | Centennial, Watkins, Littleton, Lone Tree | Aircraft, rockets and spacecraft plateau | `aeroplateau.co` (Wave 4E) |
+| `#5` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.2/dist/crests/therma-mesa-512.png" width="24" alt=""> [Therma Mesa](https://github.com/Colorado-Startups/therma-mesa) | Durango, Pagosa Springs | Geothermal heat, solar and clean tech | `thermamesa.co` (Wave 4F) |
+| `#6` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.2/dist/crests/genome-basin-512.png" width="24" alt=""> [Genome Basin](https://github.com/Colorado-Startups/genome-basin) | Aurora / Fitzsimons | Genomics, cell and gene therapy (`biosciencebasin.co` 301) | `genomebasin.co` (Wave 4D) |
 
 ## 🔒 DNS and Security Posture
 
 | Control | State |
-| --- | --- |
+|---|---|
 | Region zones | 7 `.co` zones, `$0` Free, `email_verified: true`, RUM off |
 | Mail protection | 7/7 Null MX, SPF `-all`, strict DMARC, Null DKIM |
-| DNSSEC | `photonmountain.co` and `spacepeak.co` active; 5 zones pending auto-DS in 1 to 2 days |
+| DNSSEC | `photonmountain.co` and `spacepeak.co` active; 5 zones pending auto-DS |
 
-## 🎯 Priority-Ordered Issues and Project Board
+## 🎯 Issues & Project Board (`#27`)
 
 | Priority | Item | State |
-| --- | --- | --- |
-| `P0` | `#23` | CI ubuntu-slim free pool bug |
-| `P1` | `#19` | ci-pool meter |
-| `P1` | `#18` | Update `profile/README.md` to 6 regions and crests |
+|---|---|---|
+| `Done` | `#18` / `#41` | `profile/README.md` updated to 6 locked places & Brand `v5.0.0-rc.2` crests (`9f78934`) |
+| `P0` | `#23` | CI `ubuntu-slim` free pool bug |
+| `P1` | `#19` | `ci-pool` meter |
 | `P1` | `#9` | `.github` org goals |
-| `Done/P1` | `#24` | Quality, Speed, Consumption page shipped |
-| Project | `#27` | 11 priority-ordered items |
-
-## 🔗 Quick Links
-
-| Destination | Link |
-| --- | --- |
-| Project `#27` | https://github.com/orgs/Colorado-Startups/projects/27 |
-| Repository | https://github.com/Colorado-Startups/.github |
-| Organization | https://github.com/Colorado-Startups |
-| Live site | https://coloradostartups.org |
+| `Done` | `#24` | Quality, Speed, Consumption page shipped |
+| Board | [`Project #27`](https://github.com/orgs/Colorado-Startups/projects/27) | Organization backlog |
