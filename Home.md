@@ -10,21 +10,21 @@ flowchart TB
   GH --> CP["ci-pool"]
   GH --> WT["workflow-templates"]
   GH --> Q["quality/"]
-  PROF --> REG6["Six Regions Under 100 sq mi<br/>Brand v5.0.0-rc.3 · Decisions 125 to 127"]
+  PROF --> REG6["Six Places Live under 100 sq mi<br/>Website #224 · Brand #260 (Decisions 125 to 129)"]
 ```
 
 [![Map of Colorado and six startup regions](https://coloradostartups.org/maps/colorado.svg?v=6-regions)](https://coloradostartups.org/regions/)
 
 ## 📊 Six Locked Regions (`< 100 sq mi`, Activity Ranked `#1` to `#6`)
 
-| Rank | Region | Area | Core Towns | Domain / Live Page |
-|---:|---|---:|---|---|
-| `#1` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/photon-mountain-512.png" width="24" alt=""> [Photon Mountain](https://github.com/Colorado-Startups/photon-mountain) | `75 sq mi` (`0.79x`) | Boulder, Golden, Arvada, Denver | [Region page](https://coloradostartups.org/regions/photon-mountain/) (`photonmountain.co`) |
-| `#2` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/space-peak-512.png" width="24" alt=""> [Space Peak](https://github.com/Colorado-Startups/space-peak) | `89 sq mi` (`0.94x`) | Colorado Springs, Fountain | [`spacepeak.co`](https://spacepeak.co) · [Region page](https://coloradostartups.org/regions/space-peak/) |
-| `#3` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/fusion-canyon-512.png" width="24" alt=""> [Fusion Canyon](https://github.com/Colorado-Startups/fusion-canyon) | `81 sq mi` (`0.85x`) | Fort Collins, Loveland, Windsor | [Region page](https://coloradostartups.org/regions/fusion-canyon/) (`fusioncanyon.co`) |
-| `#4` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/aero-plateau-512.png" width="24" alt=""> [Aero Plateau](https://github.com/Colorado-Startups/aero-plateau) | `92 sq mi` (`0.97x`) | Centennial, Lone Tree, Greenwood Village | [Region page](https://coloradostartups.org/regions/aero-plateau/) (`aeroplateau.co`) |
-| `#5` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/therma-mesa-512.png" width="24" alt=""> [Therma Mesa](https://github.com/Colorado-Startups/therma-mesa) | `97 sq mi` (`1.02x`) | Durango, Bayfield | [Region page](https://coloradostartups.org/regions/therma-mesa/) (`thermamesa.co`) |
-| `#6` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/genome-basin-512.png" width="24" alt=""> [Genome Basin](https://github.com/Colorado-Startups/genome-basin) | `82 sq mi` (`0.86x`) | Aurora (CU Anschutz/Fitzsimons), Glendale, Cherry Hills Village | [Region page](https://coloradostartups.org/regions/genome-basin/) (`genomebasin.co`; `biosciencebasin.co` 301) |
+| Rank | Region | Footprint (Soft `<= 8` Roads) | 4-Way Score | Core Towns | Domain / Live Surface |
+|---:|---|---:|---:|---|---|
+| `#1` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/photon-mountain-512.png" width="24" alt=""> [Photon Mountain](https://github.com/Colorado-Startups/photon-mountain) | `99 sq mi` (`1.04x`, `10` roads) | `421` (`85S/55I/32E/249R`) | Boulder, Golden, Arvada, Denver | [`photonmountain.co`](https://photonmountain.co) · [Hub](https://coloradostartups.org/regions/photon-mountain/) |
+| `#2` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/space-peak-512.png" width="24" alt=""> [Space Peak](https://github.com/Colorado-Startups/space-peak) | `89 sq mi` (`0.94x`, `5` roads) | `56` (`7S/2I/11E/36R`) | Colorado Springs, Fountain | [`spacepeak.co`](https://spacepeak.co) · [Hub](https://coloradostartups.org/regions/space-peak/) |
+| `#3` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/fusion-canyon-512.png" width="24" alt=""> [Fusion Canyon](https://github.com/Colorado-Startups/fusion-canyon) | `81 sq mi` (`0.85x`, `6` roads) | `37` (`2S/1I/0E/34R`) | Fort Collins, Loveland, Windsor | [`fusioncanyon.co`](https://fusioncanyon.co) · [Hub](https://coloradostartups.org/regions/fusion-canyon/) |
+| `#4` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/aero-plateau-512.png" width="24" alt=""> [Aero Plateau](https://github.com/Colorado-Startups/aero-plateau) | `96 sq mi` (`1.01x`, `8` roads) | `13` (`6S/0I/2E/5R`) | Centennial, Lone Tree, Greenwood Village | [`aeroplateau.co`](https://aeroplateau.co) · [Hub](https://coloradostartups.org/regions/aero-plateau/) |
+| `#5` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/therma-mesa-512.png" width="24" alt=""> [Therma Mesa](https://github.com/Colorado-Startups/therma-mesa) | `71 sq mi` (`0.75x`, `7` roads) | `8` (`2S/2I/0E/4R`) | Durango, Bayfield | [`thermamesa.co`](https://thermamesa.co) · [Hub](https://coloradostartups.org/regions/therma-mesa/) |
+| `#6` | <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/genome-basin-512.png" width="24" alt=""> [Genome Basin](https://github.com/Colorado-Startups/genome-basin) | `76 sq mi` (`0.80x`, `8` roads) | `3` (`0S/0I/0E/3R`) | Aurora (CU Anschutz/Fitzsimons), Glendale, Cherry Hills Village | [`genomebasin.co`](https://genomebasin.co) (`biosciencebasin.co` 301) · [Hub](https://coloradostartups.org/regions/genome-basin/) |
 
 ## 🏛️ Open Data, Hubs & Tools
 
@@ -39,9 +39,9 @@ flowchart TB
 
 | Control | State |
 |---|---|
-| Region zones | 7 `.co` zones, `$0` Free plan, `email_verified: true`, RUM off |
+| Region zones | 7 `.co` zones (`6` live apex sites + `biosciencebasin.co` 301), `$0` Free plan, `email_verified: true`, RUM off |
 | Mail protection | 7/7 Null MX, SPF `-all`, strict DMARC, Null DKIM |
-| DNSSEC | `photonmountain.co` and `spacepeak.co` active; 5 zones pending auto-DS window |
+| DNSSEC | `photonmountain.co` and `spacepeak.co` active; 5 `.co` zones (`fusioncanyon.co`, `genomebasin.co`, `biosciencebasin.co`, `aeroplateau.co`, `thermamesa.co`) pending auto-DS window |
 
 ## 🎯 Project Board (`#27`) & Prioritized Queue (`P0` to `P3`)
 
